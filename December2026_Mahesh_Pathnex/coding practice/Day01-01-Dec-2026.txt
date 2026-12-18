@@ -1,0 +1,12 @@
+#Installed git and configured the same from laptop.
+git checkout https://github.com/amaheshmh/Dec2026_Mahesh_Pathnex.git
+mkdir coding practice  
+mkdir timings 
+vi coding practise/Day01-01-Dec-2026.txt
+inserted the contentent by pressing i and saved wq
+vi timings/Day01-01-Dec-2026.txt
+inserted the contentent by pressing i and saved wq
+using git bash git add .
+git commit -m "first commit"
+git remote add origin https://github.com/amaheshmh/Dec2026_Mahesh_Pathnex.git
+git push -u origin main
